@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <script>
+        function soma(numero1, numero2, sinal){
+            if(sinal == "+"){
+                soma = numero1 + numero2
+                alert(soma)
+            } else if (sinal == "-"){
+                soma = numero1 - numero2
+                alert(soma)
+            } else if(sinal == "/"){
+                soma = numero1 / numero2
+                alert(soma)
+            } else if(sinal == "*"){
+                soma = numero1 * numero2
+                alert(soma)
+            }
+        }
+
+        var numero1 = Number(prompt("Digite um número: "))
+        var numero2 = Number(prompt("Digite outro número: "))
+        var sinal = prompt("Escolha umas das seguintes operações (+, -, /, *)")
+        soma(numero1, numero2, sinal)
+    </script>
+</head

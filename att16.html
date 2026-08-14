@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <script>
+        maior = 0
+        numeros = [1,4,5,67,4,32,123,48]
+
+        function somas(numeros){
+            numeros.forEach(function(numero){
+                if (numero > maior){
+                   maior = numero
+                }
+            })
+        }
+        somas(numeros)
+        alert("O maior número da lista é: " + maior)
+    </script>
+</head>

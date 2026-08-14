@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <script>
+        total = 0
+        function calcular(nota1, nota2){
+            soma = nota1 + nota2 
+            total = soma / 2
+            media(total)
+        }
+
+        function media(total){
+            if(total >= 6){
+                alert("Aprovado")
+            } else if(total < 6){
+                alert("Reprovado")
+            }
+        }
+
+        var nota1 = Number(prompt("Digite a nota da primeira avaliação: "))
+        var nota2 = Number(prompt("Digite a nota da segunda avaliação: "))
+        calcular(nota1, nota2)
+    </script>
+</head>

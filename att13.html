@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <script>
+        alunos = ["PEREIRA", "HEITOR", "RAFAEL", "ÁLEFE", "NICOLAS"]
+
+        function procurar(alunos, nome){
+            var tem = alunos.indexOf(nome)
+
+            if (tem == false) {
+                alert("Aluno encontrado")
+            } else{
+                alert("Aluno não encontrado")
+            }
+        }
+
+        var nome = prompt("Informe o nome que você está procurando: ")
+        procurar(alunos, nome)
+    </script>
+</head>

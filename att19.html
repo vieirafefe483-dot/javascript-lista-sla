@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <script>
+        nome_usuario = "João Pedro"
+        senha_usuario = 123
+
+        function verificarLogin(nome, senha){
+            if (nome_usuario == nome && senha == senha_usuario){
+                alert("Acesso permitido")
+            }else{
+                alert("Acesso negado, verifique se o nome de usuário ou a senha está correto!")
+            }
+        }
+
+        var cont = 0
+
+        while (cont < 3){
+            var nome = prompt("Informe um nome de usuário: ")
+            var senha = Number(prompt("Informe sua senha: "))
+            cont += 1
+            verificarLogin(nome, senha)
+        }
+    </script>
+</head>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+    <script>
+        
+        produtos = [50, 80, 120, 158, 200]
+
+        function total() {
+            let soma = 0
+        }
+
+        for (let produto of produtos){
+            soma += produto
+
+            return soma
+
+        }
+
+        function desconto(valor) {
+            if (valor < 100){
+                return 0
+            } else if (valor < 200 ){
+                return valor * 0.10
+            } else{
+                return valor * 0.20
+            }
+        }
+
+        valor = total()
+        des = desconto(valor)
+        alert("Total: R$" + valor)
+        alert("Desconto> R%" + desco)
+        alert("Final: R$" + (valor - desc))
+    
+    </script>
+</head>
